@@ -26,4 +26,10 @@ http://www.amazon.com/Sound-Measure-Tester-Pressure-Decibel/dp/B00CPKSE38/ref=sr
 If you search you can find the meter for less, e.g.  
 http://www.banggood.com/WS1361-Digital-Sound-Pressure-Tester-Noise-Level-Decibel-Meter-p-908844.html?currency=USD&createTmp=1&utm_source=google&utm_medium=shopping&utm_content=saul&utm_campaign=Electronic-xiao-us&gclid=CjwKEAjw8qetBRCj6vKH8IC_kwoSJADGQ8dSkiJsnWBJGATmpIYP56E_Z2m0eJitax2PdHQd4I9OrBoC-E7w_wcB
 
-To get started you will need a USB keyboard (do not get Bluetooth one), an HDMI cable to connect the unit to a monitor or TV and an Ethernet cable and available Ethernet port on your router.
+To set up your RPi you will need
+- internet-connected computer with SD card reader
+- USB keyboard (do not get Bluetooth one)
+- HDMI cable to connect the unit to a monitor or TV
+- Ethernet cable and available Ethernet port on your router.
+
+When setup is complete you will be able to access the RPi over WiFi using SSH and the other hardware will no be needed.
