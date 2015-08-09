@@ -6,6 +6,10 @@ Please follow the instructions at https://www.raspberrypi.org/help/noobs-setup/ 
 - connect your RPi to the monitor, keyboard and Ethernet and install the Raspbian OS.
 - Boot to the GUI
 
+If you do not have a keyboard or monitor available, it is still possible to configure your RPi.
+- Copy Raspbian to the SD card: https://www.raspberrypi.org/documentation/installation/installing-images/README.md
+- Connect with SSH: https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=74176
+
 ## Configuration
 Run [raspi-config](https://www.raspberrypi.org/documentation/configuration/raspi-config.md) using the command `sudo raspi-config`
 - change locale (e.g. US-UTF8), timezone (US-East), and keyboard layout
