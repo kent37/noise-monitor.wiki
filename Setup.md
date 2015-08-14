@@ -45,7 +45,7 @@ Tip: If the WiFi adapter does time out, you can restore it by unplugging and plu
 
 Tip: You can configure the WiFi network from SSH as well:
 
-    sudo nano /etc/wpa-supplicant/wpa-supplicant.conf
+    sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 
 Add the lines
 
