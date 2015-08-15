@@ -3,3 +3,4 @@ This is a project to create an inexpensive, WiFi-enabled logging noise monitor u
 - [Parts list](https://github.com/kent37/noise-monitor/wiki/PartsList)
 - [Setup](https://github.com/kent37/noise-monitor/wiki/Setup)
 - [Logging Software](https://github.com/kent37/noise-monitor/wiki/Logging)
+- [Local Web Server](https://github.com/kent37/noise-monitor/wiki/WebServer)
