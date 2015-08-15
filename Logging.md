@@ -1,3 +1,5 @@
+# _The logging software is not ready yet, please don't use!_
+
 # Logging Software
 
 The logging software is written in Python, which is installed with the base Raspbian OS. 
