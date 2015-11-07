@@ -10,12 +10,19 @@ https://www.amazon.com/gp/product/B00C5PJHNY/ref=oh_aui_detailpage_o01_s00?ie=UT
 Tontec Black case for Raspberry PI 2 Model B    	  $8  
 https://www.amazon.com/gp/product/B00NUN98TI/ref=oh_aui_detailpage_o01_s02?ie=UTF8&psc=1
 
+Alternate case - JBtek® Jet Black Case for Raspberry Pi $8  
+http://www.amazon.com/gp/product/B00ONOKPHC
+
 SanDisk Ultra 32GB UHS MicroSD card  	$14 (as fast as possible is important as this is the “hard drive”)  
 https://www.amazon.com/gp/product/B00M55C0NS/ref=oh_aui_detailpage_o01_s01?ie=UTF8&psc=1
 
 JBtek Copper Aluminum Heatsinks RPI 2 M B      	  $5 (given the tight case, the heatsink is a must have)  
 https://www.amazon.com/gp/product/B00NKAKN40/ref=oh_aui_detailpage_o01_s02?ie=UTF8&psc=1
 
+HTC Travel Adapter with Micro USB Data Cable $6  
+http://www.amazon.com/gp/product/B00CLA1N44
+
+2A power supply has more headroom and more electrical noise:
 NorthPada power charger uUSB 5V 2000ma      	  $8  
 https://www.amazon.com/gp/product/B00OY7HR1U/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
 
