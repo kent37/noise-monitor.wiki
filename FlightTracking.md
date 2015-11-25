@@ -95,3 +95,32 @@ sudo piaware-config -user username -password
 ```
 
 Finally, log on to the FlightAware website and configure the location of your antenna. This will enable MLAT support. Go to your dump1090 web page and refresh the browser. Flights with ADS-B location data are shown in green in the table; flights with MLAT location data are shown in purple.
+
+## Addendum
+
+### File locations and useful commands
+
+#### dump1090 files
+
+```
+/etc/init.d/dump1090-mutability # Executable
+/etc/default/dump1090-mutability # config file, edited by dpkg-reconfigure
+/etc/lighttpd/conf-available/89-dump1090.conf # lighttpd configuration
+
+/var/run/dump1090-mutability # JSON data files (configurable)
+/var/log/dump1090-mutability.log # log file
+
+/usr/share/dump1090-mutability # web files (HTML, js, etc) for use with lighttpd
+```
+
+#### PiAware commands
+
+```
+## Configuration
+sudo piaware-config -help
+sudo piaware-config -show
+
+## Show status
+sudo piaware-status
+tail /tmp/piaware.out
+```
