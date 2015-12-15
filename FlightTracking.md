@@ -28,6 +28,13 @@ There are also many recipes for DIY ADS-B antennas available on-line.
 
 ## Software
 
+### One stop shopping
+
+This project has scripts to set up a suite of ADS-B software - dump1090, PiAware, adsbexchange and monitoring with collectd and rrdtool. (See http://www.dump1090.com/graphs/ for an example)
+https://github.com/jprochazka/adsb-feeder
+
+Continue reading if you want to install the pieces yourself...
+
 ### dump1090
 
 `dump1090` is the software that controls the radio and receives and decodes the ADS-B signals from aircraft. I use the development build of [dump1090-mutability](https://github.com/mutability/dump1090). 
