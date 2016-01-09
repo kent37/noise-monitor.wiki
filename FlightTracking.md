@@ -105,6 +105,11 @@ Finally, log on to the FlightAware website and configure the location of your an
 
 ## Addendum
 
+### ADS-B Exchange
+
+[ADS-B Exchange](http://www.adsbexchange.com) is a non-commercial ADS-B aggregator. 
+It is easy to add them as a recipient of `dump1090` data; see http://www.adsbexchange.com/how-to-feed/
+
 ### File locations and useful commands
 
 #### dump1090 files
